@@ -9,4 +9,4 @@ image: /assets/images/2026_thermo-1.png
 ---
 
 
-![Thermo](/assets/images/2026_thermo-1.png)
+![Thermo]({{ '/assets/images/2026_thermo-1.png' | relative_url }})
