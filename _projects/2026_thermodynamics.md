@@ -9,4 +9,4 @@ image: /assets/images/2026_thermo.png
 ---
 
 
-![Thermo](/assets/images/2026_thermo.png)
+image:![Thermo](/assets/images/2026_thermo.png)
