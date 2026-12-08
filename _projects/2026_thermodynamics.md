@@ -9,4 +9,4 @@ image: /assets/images/2026_thermo.png
 ---
 
 
-<iframe src="2026_thermo.png" width="100%" height="800px"></iframe>
+![Thermo](/assets/images/2026_thermo.png)
