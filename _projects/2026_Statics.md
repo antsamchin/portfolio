@@ -5,7 +5,6 @@ description: Class project
 technologies:
   - Blank
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
 ---
 MAE 2020: 
 
