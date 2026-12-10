@@ -12,4 +12,4 @@ Design Specs:
 ![Thermo]({{ '/assets/images/Screenshot 2026-12-09 212806.png' | relative_url }})
 
 Design:
-![Thermo]({{ '/assets/images/2020 - Statics & Mechanics (5).pdf' | relative_url }})
+![Thermo]({{ '/assets/images/qwerty.png' | relative_url }})
