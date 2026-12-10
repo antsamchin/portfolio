@@ -10,3 +10,4 @@ image: /assets/images/function-graph.png
 MAE 2020: 
 
 Design Specs:
+![Thermo]({{ '/assets/images/2026_thermo-1.png' | relative_url }})
